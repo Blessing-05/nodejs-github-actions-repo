@@ -17,6 +17,7 @@ jobs:
   
   build:
     runs-on: ubuntu-slim
+    needs: test
     steps:
       - name: getting my code first
         uses: actions/checkout@v6
@@ -27,4 +28,4 @@ jobs:
       - name: installing dependencies
         run: npm install
       - name: start my app
-        run: npm run build
+        run: npm run 
