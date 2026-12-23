@@ -6,7 +6,7 @@ export default function App() {
   return (
     <main className="app">
       <p className="eyebrow">GITHUB ACTIONS PRACTICE PROJECT</p>
-      <h1>React Demo App</h1>
+      <h1>Welcome to devops channel</h1>
       <p className="intro">
         A small application for practising automated tests and CI workflows.
       </p>
