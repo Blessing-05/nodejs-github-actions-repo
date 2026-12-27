@@ -1,7 +1,9 @@
 name: Testing and Building my app
 on: 
-  pull_request:
-    types: [opened, closed]
+  push: 
+    branches: 
+      - 'main'
+      - 'App.js'
 jobs:
   test:
     runs-on: ubuntu-slim
